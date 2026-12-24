@@ -1,6 +1,6 @@
 # Downloads
 
-The installers of the desktop app for macOS, Windows and Linux. Take the newest one from [Releases](https://github.com/getodin/downloads/releases/latest).
+The installers of the desktop app for macOS, Windows and Linux. Take the newest one from [Releases](https://github.com/openvectorq/downloads/releases/latest).
 
 | System | File |
 |---|---|
